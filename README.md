@@ -1,6 +1,6 @@
 # Let It Out — 給自己一點空間
 
-Current version: 2.0.0-alpha.3
+Current version: 2.0.0-alpha.4.1
 
 Psychology-informed recreational interaction prototype; not a clinical intervention.
 
@@ -15,6 +15,8 @@ Psychology-informed recreational interaction prototype; not a clinical intervent
 - Slice and Break currently require pointer input; keyboard parity and animated fragment physics pending.
 
 - Release: optional private note, directional drag or accessible buttons to tear, crumple or fade; clears text after the effect or on mode exit. CSS prototype, not paper physics.
+
+- Alpha.4.1: fragment gravity, damped motion, boundary bounce, gradient shading and optional synthesized slice/break audio. No inter-fragment collisions; slice requires reset for a new object. Browser tests pending.
 
 ## Design principles
 Autonomy, noncompetitive exploration, optional relaxation, no accounts or persisted emotional ratings. Optional before/after self-ratings are not a validated clinical measure.
