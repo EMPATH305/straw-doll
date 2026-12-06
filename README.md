@@ -4,7 +4,7 @@ A playful interactive space to let out emotions and unwind.
 
 # 今天不想忍了。 | Let It Out
 
-Version: v1.3.0
+Version: v1.4.0
 
 A small, fictional straw-doll interaction game. No accounts, backend, analytics, or stored notes.
 
@@ -17,6 +17,8 @@ A small, fictional straw-doll interaction game. No accounts, backend, analytics,
 
 - Responsive touch controls, tool-specific cursors and impact animations.
 - Optional synthesized ambient noise; ambient audio and burst stop when the tab is hidden.
+
+- Temporary combo display, arena feedback, pointer capture cleanup and decorative particle accessibility improvements.
 
 ## Run
 Open `index.html` in a modern browser, or enable GitHub Pages from `main` / root.
