@@ -1,3 +1,6 @@
+## Woodwork — alpha.7.1 refinement
+Removed shape-fitting from the public interface per user feedback; peg tapping is now the sole accessible woodwork activity. Added shaded wood grain and cylindrical peg rendering. Legacy fitting code remains inactive. JavaScript syntax checked; browser and audio verification pending.
+
 ## Woodwork — alpha.7.0 expansion
 Standalone `woodwork.html`: four rotatable wooden shapes with proximity snapping, four incremental pegs, procedural wood sounds (off by default), touch and keyboard alternatives. JavaScript syntax checked; browser, audio and deployment verification pending. No rigid-body simulation yet. Future 3D sandbox is experimental, not AAA scope.
 
