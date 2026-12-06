@@ -1,3 +1,6 @@
+## Alpha.9.1–9.2 foundation
+Woodwork: downward gesture velocity controls peg insertion, increasing depth reduces travel, tap/button alternatives remain. Optional sample engine `wood-audio.js` supports decoded recording banks, randomized pitch, gain and stereo position. Recording bank intentionally empty pending licensed assets; synthesized fallback remains active. Syntax checked only; browser and listening tests pending.
+
 ## Alpha.8.0 / Woodwork alpha.7.2
 Grouped responsive homepage navigation, consolidated studio links, muted charcoal palette, paper gesture guard. Woodwork adds progressive local sanding, optional friction audio and brief peg impact feedback. Syntax checked; browser and deployment testing pending. Sanding is a 2D approximation; no force simulation or open world yet.
 
