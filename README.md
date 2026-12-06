@@ -1,6 +1,6 @@
 # Let It Out — 給自己一點空間
 
-Current version: 2.0.0-alpha.4.3
+Current version: 2.0.0-alpha.4.3.1
 
 Psychology-informed recreational interaction prototype; not a clinical intervention.
 
@@ -16,11 +16,13 @@ Psychology-informed recreational interaction prototype; not a clinical intervent
 
 - Release: optional private note, directional drag or accessible buttons to tear, crumple or fade; clears text after the effect or on mode exit. CSS prototype, not paper physics.
 
-- Alpha.4.1: fragment gravity, damped motion, boundary bounce, gradient shading and optional synthesized slice/break audio. No inter-fragment collisions; slice requires reset for a new object. Browser tests pending.
+- Alpha.4.1: fragment gravity, damped motion, boundary bounce, gradient shading and optional synthesized slice/break audio. No inter-fragment collisions; reset restores a complete object. Browser tests pending.
 
 - Alpha.4.2: 80 coupled radial springs, localized deformation and gel/slow-rebound foam presets. Approximate contour simulation, not a volumetric soft-body solver; device testing pending.
 
 - Alpha.4.3: sand texture, gesture-triggered fading water rings and optional soft/odd synthesized ASMR timbres. No actual fluid or granular physics; audio and device tests pending.
+
+- Alpha.4.3.1: repeated slicing of existing fragments in current screen coordinates, finite gesture intersection, minimum fragment area and conservative fragment budget. Browser validation pending.
 
 ## Design principles
 Autonomy, noncompetitive exploration, optional relaxation, no accounts or persisted emotional ratings. Optional before/after self-ratings are not a validated clinical measure.
