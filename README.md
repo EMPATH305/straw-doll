@@ -1,3 +1,28 @@
+# Let It Out — 給自己一點空間
+
+Current version: 2.0.0-alpha.1
+
+Psychology-informed recreational interaction prototype; not a clinical intervention.
+
+## Modes
+- Squeeze: pointer-driven elastic deformation with damped spring recovery.
+- Flow: freeform sand-like line drawing with bounded stroke history.
+- Still: optional 4-second inhale / 6-second exhale visual rhythm; pause anytime.
+- Classic: original v1.4.0 straw doll preserved at `classic.html`.
+
+## Design principles
+Autonomy, noncompetitive exploration, optional relaxation, no accounts or persisted emotional ratings. Optional before/after self-ratings are not a validated clinical measure.
+
+## Technical approach
+Native Canvas, Pointer Events, ResizeObserver and requestAnimationFrame. No dependencies or backend for this alpha. Vite, Vitest and physics libraries are deferred pending prototype feedback.
+
+## Verification
+Remote commits confirmed; browser, accessibility, device and deployment tests pending. No efficacy claims.
+
+## Roadmap
+Alpha.2: Slice and Break; Alpha.3: Release and usability refinement; Beta: automated tests and user feedback.
+
+## Previous version documentation
 # straw-doll
 A playful interactive space to let out emotions and unwind.
 
