@@ -1,3 +1,6 @@
+## Woodwork — alpha.7.0 expansion
+Standalone `woodwork.html`: four rotatable wooden shapes with proximity snapping, four incremental pegs, procedural wood sounds (off by default), touch and keyboard alternatives. JavaScript syntax checked; browser, audio and deployment verification pending. No rigid-body simulation yet. Future 3D sandbox is experimental, not AAA scope.
+
 ## Academic Chaos — alpha.6.0 expansion
 Standalone `academic.html`: custom local-only labels, gesture-based report tearing, approximate exam crumpling, task removal and swipe-away notifications, optional synthesized paper ASMR and keyboard-accessible alternative buttons. Browser testing pending. No real tasks or messages are modified.
 
