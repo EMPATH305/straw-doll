@@ -1,6 +1,6 @@
 # Let It Out — 給自己一點空間
 
-Current version: 2.0.0-alpha.1
+Current version: 2.0.0-alpha.2
 
 Psychology-informed recreational interaction prototype; not a clinical intervention.
 
@@ -9,6 +9,10 @@ Psychology-informed recreational interaction prototype; not a clinical intervent
 - Flow: freeform sand-like line drawing with bounded stroke history.
 - Still: optional 4-second inhale / 6-second exhale visual rhythm; pause anytime.
 - Classic: original v1.4.0 straw doll preserved at `classic.html`.
+
+- Slice: straight gesture chord clips a convex polygon into two pieces.
+- Break: location-based crack marks and five-hit radial fragment prototype.
+- Slice and Break currently require pointer input; keyboard parity and animated fragment physics pending.
 
 ## Design principles
 Autonomy, noncompetitive exploration, optional relaxation, no accounts or persisted emotional ratings. Optional before/after self-ratings are not a validated clinical measure.
