@@ -1,3 +1,6 @@
+## Academic Chaos — alpha.6.0 expansion
+Standalone `academic.html`: custom local-only labels, gesture-based report tearing, approximate exam crumpling, task removal and swipe-away notifications, optional synthesized paper ASMR and keyboard-accessible alternative buttons. Browser testing pending. No real tasks or messages are modified.
+
 ## Pixel Arcade — alpha.5.0 expansion
 Standalone `arcade.html`: pixel straw dummy, continuous gesture-based cell removal, bounded particles, optional synthesized arcade audio, effect intensity, keyboard and reduced-motion controls. Main experience remains alpha.4.3.1. Browser and audio testing pending; no anatomical gore or clinical claims.
 
