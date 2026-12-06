@@ -1,3 +1,6 @@
+## Pixel Arcade — alpha.5.0 expansion
+Standalone `arcade.html`: pixel straw dummy, continuous gesture-based cell removal, bounded particles, optional synthesized arcade audio, effect intensity, keyboard and reduced-motion controls. Main experience remains alpha.4.3.1. Browser and audio testing pending; no anatomical gore or clinical claims.
+
 # Let It Out — 給自己一點空間
 
 Current version: 2.0.0-alpha.4.3.1
