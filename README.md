@@ -1,6 +1,6 @@
 # Let It Out — 給自己一點空間
 
-Current version: 2.0.0-alpha.2
+Current version: 2.0.0-alpha.3
 
 Psychology-informed recreational interaction prototype; not a clinical intervention.
 
@@ -13,6 +13,8 @@ Psychology-informed recreational interaction prototype; not a clinical intervent
 - Slice: straight gesture chord clips a convex polygon into two pieces.
 - Break: location-based crack marks and five-hit radial fragment prototype.
 - Slice and Break currently require pointer input; keyboard parity and animated fragment physics pending.
+
+- Release: optional private note, directional drag or accessible buttons to tear, crumple or fade; clears text after the effect or on mode exit. CSS prototype, not paper physics.
 
 ## Design principles
 Autonomy, noncompetitive exploration, optional relaxation, no accounts or persisted emotional ratings. Optional before/after self-ratings are not a validated clinical measure.
