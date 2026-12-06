@@ -1,3 +1,6 @@
+## 2.0 consolidation — phase 1
+Shared `studio.css` for academic, arcade and woodwork; responsive controls and focus styles. Woodwork guards overlapping strikes and consumes coalesced sanding pointer events. Inline JS syntax checked for all four current pages. Pending: licensed recorded audio, browser/device acceptance, material physics and classic page audit. No new rooms during consolidation.
+
 ## Alpha.9.1–9.2 foundation
 Woodwork: downward gesture velocity controls peg insertion, increasing depth reduces travel, tap/button alternatives remain. Optional sample engine `wood-audio.js` supports decoded recording banks, randomized pitch, gain and stereo position. Recording bank intentionally empty pending licensed assets; synthesized fallback remains active. Syntax checked only; browser and listening tests pending.
 
