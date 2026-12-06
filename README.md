@@ -1,3 +1,6 @@
+## Alpha.8.0 / Woodwork alpha.7.2
+Grouped responsive homepage navigation, consolidated studio links, muted charcoal palette, paper gesture guard. Woodwork adds progressive local sanding, optional friction audio and brief peg impact feedback. Syntax checked; browser and deployment testing pending. Sanding is a 2D approximation; no force simulation or open world yet.
+
 ## Woodwork — alpha.7.1 refinement
 Removed shape-fitting from the public interface per user feedback; peg tapping is now the sole accessible woodwork activity. Added shaded wood grain and cylindrical peg rendering. Legacy fitting code remains inactive. JavaScript syntax checked; browser and audio verification pending.
 
